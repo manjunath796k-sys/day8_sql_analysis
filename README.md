@@ -1,21 +1,21 @@
 # Day 8 - SQL for Data Analysis
 
-This repository contains my Day 8 SQL assignment completed as part of SQL learning.
-
 ## Objective
 
-Create a sample database and use SQL queries to answer business-related questions using Employee and Department data.
+This project demonstrates both fundamental and advanced SQL concepts by analyzing retail business data using the Customers and Orders datasets. The assignment covers database creation, data retrieval, business reporting, joins, subqueries, window functions, CASE statements, and Common Table Expressions (CTEs).
 
-## Database Used
+## Dataset
 
-**CompanyDB**
+The project uses the following datasets:
 
-### Tables
+- Customers
+- Orders
 
-- Departments
-- Employees
+## Database
 
-## Concepts Covered
+MySQL 8.0
+
+## Topics Covered
 
 - CREATE DATABASE
 - CREATE TABLE
@@ -24,50 +24,81 @@ Create a sample database and use SQL queries to answer business-related question
 - WHERE
 - ORDER BY
 - LIMIT
-- Aggregate Functions (COUNT, SUM, AVG)
+- AND, OR, IN, BETWEEN, LIKE
+- Aggregate Functions (COUNT, SUM, AVG, MIN, MAX)
 - GROUP BY
 - HAVING
 - INNER JOIN
 - LEFT JOIN
 - RIGHT JOIN
-- CASE Statement
-- Subquery
+- Subqueries
+- CASE WHEN
+- Window Functions (ROW_NUMBER, RANK)
+- Common Table Expressions (CTE)
 
-## Business Queries
+## Business Questions Solved
 
-The assignment includes 10 business queries such as:
+### Basic SQL
 
-- Display all employees
-- Employees earning above a certain salary
-- Top 5 highest paid employees
-- Average salary by department
-- Departments with average salary above a threshold
-- Employee and department details using JOIN
-- Salary categorization using CASE
-- Employees earning above average salary
-- Employee count by department
-- Department with highest salary expense
+1. Display all customer details.
+2. Find customers from a specific region.
+3. List the top 5 highest-value orders.
+4. Calculate total sales by category.
+5. Find customers with purchases above a given threshold.
+6. Display monthly sales.
+7. Categorize orders using CASE statements.
+8. Retrieve orders with sales above the average.
+9. Display customer and order details using JOINs.
+10. Generate business insights using aggregate functions.
 
-## Supporting Exercises
+### Advanced SQL
 
-- WHERE filter
-- ORDER BY with LIMIT
-- COUNT, SUM and AVG with GROUP BY
-- JOIN
-- HAVING
-- Subquery
+1. Find the top 5 customers by total sales.
+2. Find customers who placed more than 5 orders.
+3. Find the region with the highest average order profit.
+4. List orders with sales greater than the overall average sales.
+5. Categorize orders as High Value, Medium Value, or Low Value.
+6. Find the most popular category in each region.
+7. Identify customers who have never placed an order.
+8. Calculate total profit for each customer and rank them.
+9. Find the month with the highest total sales.
+10. Use a Common Table Expression (CTE) to calculate customer profit and filter customers above a profit threshold.
 
-## Insights
+## SQL Concepts Demonstrated
 
-- IT department has the highest average salary.
-- Finance and IT have higher salary expenses.
-- Some employees earn above the company average salary.
-- CASE statement helps classify employees based on salary.
+- Data Definition Language (DDL)
+- Data Manipulation Language (DML)
+- Data Query Language (DQL)
+- Filtering and Sorting
+- Aggregate Functions
+- Grouping and Aggregation
+- JOIN Operations
+- Nested Subqueries
+- CASE Expressions
+- Window Functions
+- Common Table Expressions (CTEs)
 
-## Tools Used
+## How to Run
 
-- MySQL
-- MySQL Workbench
+1. Create a MySQL database.
+2. Import the Customers and Orders datasets.
+3. Execute the SQL queries in order.
+4. Review the output for each business question.
+
+## Key Insights
+
+- Identified the top-performing customers based on total sales.
+- Compared customer purchasing behavior using order counts.
+- Determined the region with the highest average profit.
+- Categorized orders into different value groups using CASE statements.
+- Ranked customers based on total profit using window functions.
+- Identified the highest-performing sales month.
+- Used subqueries and CTEs to simplify complex business reporting queries.
+
+## Learning Outcome
+
+This assignment strengthened my understanding of SQL by applying both basic and advanced concepts to solve real-world business reporting problems. It provided practical experience in writing efficient queries, analyzing data, and generating meaningful insights from relational databases.
 
 ## Author
+
 Manjunath Kumbar
